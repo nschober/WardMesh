@@ -1,0 +1,6 @@
+{
+  "name": "WardMesh",
+  "description": "Local image-to-STL 3D key reconstruction studio with sub-pixel edge detection, millimeter calibration, keyway warding profiles, and watertight STL export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
